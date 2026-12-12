@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Waiver – Honeybear Jiu Jitsu</title>
+<style>
+:root{--bg:#1f2328;--card:#2a2f36;--ink:#f3f1ec;--mute:#c9c5bc;--gold:#f2a516;--gold-ink:#1a1400;--err:#ff8a80;--ok:#8fe3a3;--line:#4a515b;
+--f:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+*{box-sizing:border-box}
+html{font-size:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f);line-height:1.5;font-size:1.0625rem}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:var(--gold);color:var(--gold-ink);padding:8px 12px;z-index:9}
+header{padding:20px 16px 8px;max-width:760px;margin:0 auto}
+header h1{margin:0;font-size:1.6rem;color:var(--gold)}
+header p{margin:4px 0 0;color:var(--mute)}
+main{max-width:760px;margin:0 auto;padding:8px 16px 48px}
+section{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;margin:16px 0}
+h2{margin:0 0 10px;font-size:1.2rem}
+.waiver{max-height:60vh;overflow:auto;border:1px solid var(--line);border-radius:8px;padding:16px 18px;background:#22272d;line-height:1.6}
+.waiver:focus{outline:3px solid var(--gold);outline-offset:2px}
+.waiver p{margin:0 0 20px}
+.waiver p:last-child{margin-bottom:0;font-weight:600}
+.waiver .t{font-weight:700;text-align:center;margin:0 0 2px;font-size:1.05rem}
+.waiver .t+p:not(.t){margin-top:18px}
+.waiver strong{color:var(--gold);display:block;margin-bottom:4px}
+.hint{color:var(--mute);font-size:.95rem;margin:8px 0 0}
+label{display:block;font-weight:600;margin:12px 0 4px}
+.opt{font-weight:400;color:var(--mute)}
+input[type=text],input[type=email],input[type=tel],input[type=date],select,textarea{width:100%;min-height:44px;padding:10px 12px;font:inherit;color:var(--ink);background:#1b1f24;border:1px solid #7a828d;border-radius:8px}
+textarea{min-height:70px}
+input:focus,select:focus,textarea:focus,button:focus,canvas:focus{outline:3px solid var(--gold);outline-offset:2px}
+.grid{display:grid;gap:0 14px;grid-template-columns:1fr}
+@media(min-width:600px){.grid.two{grid-template-columns:1fr 1fr}}
+fieldset{border:1px solid var(--line);border-radius:10px;padding:4px 14px 14px;margin:12px 0}
+legend{font-weight:700;padding:0 6px}
+.check{display:flex;gap:12px;align-items:flex-start;margin:10px 0;font-weight:400;padding:12px 14px;border:2px solid var(--line);border-radius:10px;background:#22272d;cursor:pointer}
+.check:has(input:checked){border-color:var(--gold);background:#2f2a1c}
+.check input{width:26px;height:26px;margin-top:1px;flex:none;accent-color:var(--gold);cursor:pointer}
+.choice{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:8px 0 12px}
+.choice label{margin:0;display:flex;gap:10px;align-items:center;padding:14px;border:2px solid var(--line);border-radius:10px;background:#22272d;cursor:pointer;font-weight:700}
+.choice label:has(input:checked){border-color:var(--gold);background:#2f2a1c;color:var(--gold)}
+.choice input{width:24px;height:24px;flex:none;accent-color:var(--gold);margin:0}
+.choice small{display:block;font-weight:400;color:var(--mute)}
+.sigprev{font:italic 2rem 'Brush Script MT','Segoe Script',cursive;background:#fff;color:#111;border-radius:8px;min-height:72px;padding:12px 16px;margin-top:8px}
+button{min-height:44px;padding:10px 18px;font:inherit;font-weight:700;border-radius:8px;border:2px solid var(--gold);cursor:pointer}
+.primary{background:var(--gold);color:var(--gold-ink);width:100%;font-size:1.1rem}
+.primary[disabled]{opacity:.6;cursor:wait}
+.ghost{background:transparent;color:var(--gold)}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:8px}
+canvas{display:block;width:100%;height:180px;background:#fff;border-radius:8px;touch-action:none;cursor:crosshair}
+.msg{padding:12px 14px;border-radius:8px;margin:12px 0;font-weight:600}
+.msg.err{background:#3a1f1f;color:var(--err);border:1px solid var(--err)}
+.msg.ok{background:#1f3a27;color:var(--ok);border:1px solid var(--ok)}
+.minor-note{color:var(--gold);font-weight:600}
+footer{max-width:760px;margin:0 auto;padding:0 16px 32px;color:var(--mute);font-size:.9rem}
+[hidden]{display:none!important}
+@media(forced-colors:active){canvas{border:2px solid CanvasText}}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+</head>
+<body>
+<a class="skip" href="#form">Skip to the form</a>
+<header>
+  <h1>Honeybear Jiu Jitsu waiver</h1>
+  <p>Takes about 3 minutes. A parent can sign once for the whole family, and you'll get a copy by email.</p>
+</header>
+<main>
+<form id="form" novalidate>
+<div style="position:absolute;left:-5000px" aria-hidden="true"><label for="website">Leave this empty</label><input id="website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+  <section aria-labelledby="h-read">
+    <h2 id="h-read">1. Read the waiver</h2>
+    <div class="waiver" id="waiver" tabindex="0" role="region" aria-label="Waiver text, scrollable">
+<p class="t">Honeybear Jiu Jitsu</p>
+<p class="t">Release and Waiver of Liability and Indemnity Agreement Waiver</p>
+<p class="t">(Read Carefully Before Signing)</p>
+<p><strong>Participation is voluntary:</strong> The participant has been advised by Honeybear Jiu Jitsu LLC (hereinafter HBJJ) that participation in any and all activities is voluntary.  Participant understands and agrees that, if at any time, participant feels anything to be unsafe, including but not limited to equipment, facilities and/or activities, participant will immediately take all precautions to avoid the unsafe area, equipment, and/or activity and refuse to participate further.</p>
+<p><strong>Understand risks of participation:</strong> Participant fully understands and acknowledges that: (a) there are risks and dangers associated with participation in martial arts events and activities which could result in bodily injury, partial and/or total disability, contraction of illness and/or disease, paralysis and death, (b) the social, physical, mental, and economic losses and/or damages, which could result from these risks and dangers described above, could be severe, (c) these risks and dangers may be caused by the action, inaction or negligence of the participant or the action, inaction or negligence of others, including, but not limited to, the parties named below, and (d) there may be other risks not known to us or are not reasonably foreseeable at this time.</p>
+<p><strong>Acknowledge risks of participation:</strong> Participant hereby acknowledges that the activities are very dangerous and involve the risk of serious injury and/or death and/or property damage.  Each of the undersigned also expressly acknowledges that injuries received may be compounded or increased by negligent rescue operations or procedures.</p>
+<p><strong>Acceptance of responsibility/assumption of risk of participation:</strong> Participant accepts and assumes such risks and responsibility for the losses and/or damages following such injury, contracted illness or disease, disability, paralysis or death, however caused and whether caused in whole or in part by the negligence of HBJJ, its owners, agents or employees, or by intentional conduct of parties not an owner, agent, instructor, or employee of HBJJ.</p>
+<p><strong>Participant responsibilities:</strong> I certify that I am in good health and physical condition, and do not have any communicable illnesses, conditions or diseases.  I certify that I will not participate in any activities if I am not in good health and physical condition.  It is my responsibility to be aware of the demands of the activity at all times.  It is my responsibility to be adequately equipped and physically prepared.  It is my responsibility to follow the instructions of the designated class leader.  Skills taught in this program will not assure my safety in situations of self-defense.  I am solely responsible for my own personal safety and the safety of others in the program.</p>
+<p><strong>Release of liability/covenant not to sue:</strong> Participant hereby releases, waives, discharges, and covenants not to sue HBJJ, the martial arts facility used by the participant, including its owners, managers, promoters, lessees of premises used to conduct the martial arts event or program, premises and event inspectors, underwriters, consultants and others who give recommendations, directions or instructions to engage in risk evaluation or loss control activities regarding the martial arts facility or events held at such facility and each of them, their directors, officers, agents, employees, from all liability to the undersigned, my/our personal representatives, assigns, executors, heirs and next to kin, for any and all claims, demands, losses or damages and any claims or demands therefore on account of any injury, including but not limited to the death of the participant or damage to property, arising out of or relating to the events(s) caused alleged to be caused in whole or in part by the negligence of the releasee or otherwise.</p>
+<p><strong>Release applies to all parties associated with HBJJ:</strong> This release applies to all parties including Honeybear Jiu Jitsu LLC, Ehren David, Sheila David individually and his marital community, any designated instructors, guest instructors, the owners and officers of these organizations, the instructors, and the owners of the property location.</p>
+<p><strong>Release construed broadly:</strong> Each of the undersigned further expressly agrees that the foregoing release, waiver, and indemnity agreement is intended to be as broad and inclusive as is permitted by the law of the Province or State in which the event is conducted and that if any portion is held invalid, it is agreed that the balance shall notwithstanding continue in full legal force and effect.  This release also applies to any dependents, parents, heirs, guardians, family, or any other party having the right to pursue any and all claims on the participant’s behalf.</p>
+<p><strong>Minor participation requirements:</strong> In consideration of being permitted to participate in any way with HBJJ and/or being permitted to enter for any purpose any restricted area (herein defined as any area where admittance to the general public is prohibited), the parent(s) and/or legal guardian(s) of the minor participant named below agree: Prior to participating in the below martial arts activity or event, the Participant, parent(s) and/or legal guardian(s) will inspect the facilities and equipment to be used, and if he or she believes anything is unsafe, the participant will immediately advise the officials of such condition and refuse to participate.</p>
+<p><strong>Legal Guardian must defend, indemnify, and hold harmless HBJJ for minor:</strong> On behalf of the participant and individually, the undersigned parent(s) and/or legal guardian(s) for the minor participant executes this Waiver and Release.  If, despite the release, the participant makes a claim against any of the Releasees, the parents(s) and/or legal guardian(s) will reimburse the Releasee for any money which they have paid to the participant, or on his behalf, and hold them harmless.</p>
+<p><strong>Release applies to family, heirs etc:</strong> This release applies to any claim the participant or any parent, guardian, family member, dependant, heir or any other party having the right to make a claim on behalf against HBJJ, guest instructors and organizations, the owners of these organizations, the instructors, and any owners of the property location.</p>
+<p><strong>Only sanctioned use of skills:</strong> The participant understands that the skills taught at HBJJ are to be used solely in accord with the law, that  the participant has been explicitly instructed to not use the skills taught at HBJJ outside of class with the exception of sanctioned tournaments or MMA events.  I am solely responsible for my actions using the skills taught by HBJJ, and agree to defend and indemnify HBJJ for any of my actions that result in claims against HBJJ.</p>
+<p><strong>Model release:</strong> I agree that HBJJ may use my image, photo, likeness for any purpose, including but not limited to: HBJJ website, promotions, instructional videos, and school advertisements.</p>
+<p><strong>Release of personal property loss:</strong> Participant is responsible for their own personal property and agree to release and hold harmless HBJJ for any losses of personal property.</p>
+<p><strong>HBJJ Right to prohibit practice or participation:</strong> HBJJ reserved the right to prohibit participation for any reason without providing a refund.</p>
+<p><strong>Validity of release:</strong> If any portion of this agreement shall be held invalid, illegal or unenforceable to any extent and for any reason by any Court of competent jurisdiction, the remainder of this agreement shall not be affected thereby and shall be enforceable to the full extent permitted by law.</p>
+<p><strong>Participant medical coverage:</strong> By signing below, participant acknowledges that they carry personal medical insurance and/or participant understands that he/she is solely responsible for his or her own medical bills and any injury regardless of the cause.</p>
+<p><strong>I HAVE READ THIS RELEASE AND WAIVER OF LIABILITY, ASSUMPTION OF RISK AND INDEMNITY AGREEMENT, FULLY UNDERSTAND ITS TERMS, UNDERSTAND THAT I HAVE GIVEN UP SUBSTANTIAL RIGHTS BY SIGNING IT, AND HAVE SIGNED IT FREELY AND VOLUNTARILY WITHOUT ANY INDUCEMENT, ASSURANCE, OR GUARANTEE BEING MADE TO ME AND INTEND MY SIGNATURE TO BE COMPLETE AND UNCONDITIONAL RELEASE OF ALL LIABILITY TO THE GREATEST EXTENT ALLOWED BY LAW.  I DECLARE UNDER PENALTY OF PERJURY UNDER THE LAWS OF THE STATE OF WASHINGTON THAT THIS STATEMENT IS TRUE AND CORRECT.</strong></p>
+    </div>
+    <p class="hint">Version: NEW 2024 Student Liability Waiver (Doc rev. 2023-12-28)</p>
+  </section>
+
+  <section aria-labelledby="h-who">
+    <h2 id="h-who">2. Who's training?</h2>
+    <p class="hint">List everyone this waiver covers. Anyone under 18 needs a parent or legal guardian to sign.</p>
+    <div id="parts"></div>
+    <div class="row"><button type="button" class="ghost" id="addPart">+ Add another participant</button></div>
+  </section>
+
+  <section aria-labelledby="h-signer">
+    <h2 id="h-signer">3. Person signing</h2>
+    <p id="minorNote" class="minor-note" hidden>Someone listed is under 18, so a parent or legal guardian needs to sign.</p>
+    <div class="grid two">
+      <div><label for="sName">Full legal name</label><input id="sName" type="text" autocomplete="name" required></div>
+      <div><label for="sDob">Your date of birth</label><input id="sDob" type="date" required></div>
+      <div><label for="sRel">Relationship to participant(s)</label>
+        <select id="sRel" required>
+          <option value="Self">I'm the participant (18+)</option>
+          <option value="Parent">Parent</option>
+          <option value="Legal guardian">Legal guardian</option>
+          <option value="Self and parent">Myself and my kids</option>
+        </select></div>
+      <div><label for="sEmail">Email <span class="opt">(your copy goes here)</span></label><input id="sEmail" type="email" autocomplete="email" required></div>
+      <div><label for="sPhone">Phone</label><input id="sPhone" type="tel" autocomplete="tel" required></div>
+      <div><label for="sAddr">Mailing address <span class="opt">(optional)</span></label><input id="sAddr" type="text" autocomplete="street-address"></div>
+    </div>
+    <fieldset><legend>Emergency contact</legend>
+      <div class="grid two">
+        <div><label for="eName">Name</label><input id="eName" type="text" required></div>
+        <div><label for="ePhone">Phone</label><input id="ePhone" type="tel" required></div>
+      </div>
+    </fieldset>
+  </section>
+
+  <section aria-labelledby="h-sign">
+    <h2 id="h-sign">4. Sign</h2>
+    <label class="check"><input type="checkbox" id="cRead" required> <span>I have read the whole waiver above, understand it, and agree to it on behalf of myself and every participant listed.</span></label>
+    <label class="check"><input type="checkbox" id="cEsign" required> <span>I agree to sign electronically. It counts the same as signing on paper, and I can ask Honeybear Jiu Jitsu for a paper copy any time.</span></label>
+    <fieldset class="sigway"><legend>How do you want to sign?</legend>
+      <div class="choice">
+        <label><input type="radio" name="sigway" id="wDraw" value="draw" checked><span>Draw it<small>Finger or mouse</small></span></label>
+        <label><input type="radio" name="sigway" id="wType" value="type"><span>Type it<small>Use your keyboard</small></span></label>
+      </div>
+      <div id="drawBox">
+        <label for="pad">Draw your signature in the white box</label>
+        <canvas id="pad" tabindex="0" role="img" aria-label="Signature box"></canvas>
+        <div class="row"><button type="button" class="ghost" id="clearPad">Clear and redo</button></div>
+      </div>
+      <div id="typeBox" hidden>
+        <label for="typed">Type your full legal name</label>
+        <input id="typed" type="text" autocomplete="off">
+        <p class="hint">It has to match the name you entered in step 3.</p>
+        <div class="sigprev" id="sigprev" aria-hidden="true"></div>
+      </div>
+    </fieldset>
+    <div id="msg" role="alert" aria-live="assertive"></div>
+    <button type="submit" class="primary" id="go">Sign waiver</button>
+  </section>
+</form>
+<section id="done" hidden tabindex="-1" aria-labelledby="h-done">
+  <h2 id="h-done">You're all set</h2>
+  <p>Thanks! Your waiver is signed. Waiver ID: <strong id="doneId"></strong></p>
+  <p id="doneMail"></p>
+  <p>Questions? Text or call (360) 470-4947.</p>
+</section>
+</main>
+<footer>Honeybear Jiu Jitsu · 214 W Young St, Elma, WA 98541 · (360) 470-4947</footer>
+
+<script>
+(function(){
+  var ENDPOINT='https://script.google.com/macros/s/AKfycbw8McDtygOC9ZJXMvNnIYabA2EKayFUTWfjsu-cPvn4rgpaqP-6D3LJD5Pqg4473I72/exec';
+  var $=function(id){return document.getElementById(id)};var T0=Date.now();
+  var partsEl=$('parts'),n=0;
+  function addPart(first){
+    n++;var i=n;var fs=document.createElement('fieldset');fs.className='part';
+    fs.innerHTML='<legend>Participant '+i+'</legend><div class="grid two">'+
+      '<div><label for="pN'+i+'">Full name</label><input id="pN'+i+'" class="pName" type="text" required></div>'+
+      '<div><label for="pD'+i+'">Date of birth</label><input id="pD'+i+'" class="pDob" type="date" required></div></div>'+
+      '<label for="pM'+i+'">Medical notes or injuries coaches should know <span class="opt">(optional)</span></label>'+
+      '<textarea id="pM'+i+'" class="pMed"></textarea>'+
+      (first?'':'<div class="row"><button type="button" class="ghost rm">Remove participant '+i+'</button></div>');
+    partsEl.appendChild(fs);
+    var rm=fs.querySelector('.rm');if(rm)rm.onclick=function(){fs.remove();checkMinor();$('addPart').focus()};
+    fs.querySelector('.pDob').addEventListener('change',checkMinor);
+    if(!first)fs.querySelector('.pName').focus();
+  }
+  function age(v){var d=new Date(v+'T12:00:00');if(isNaN(d))return NaN;var t=new Date(),a=t.getFullYear()-d.getFullYear(),m=t.getMonth()-d.getMonth();if(m<0||(m===0&&t.getDate()<d.getDate()))a--;return a}
+  function checkMinor(){var any=[].some.call(document.querySelectorAll('.pDob'),function(x){var a=age(x.value);return a<18});$('minorNote').hidden=!any}
+  $('addPart').onclick=function(){addPart(false)};
+  addPart(true);
+  // signature pad
+  var c=$('pad'),ctx,drawing=false,inked=false,last=null;
+  function size(){var r=c.getBoundingClientRect(),dpr=window.devicePixelRatio||1;var keep=inked?c.toDataURL():null;c.width=r.width*dpr;c.height=r.height*dpr;ctx=c.getContext('2d');ctx.scale(dpr,dpr);ctx.lineWidth=2.5;ctx.lineCap='round';ctx.lineJoin='round';ctx.strokeStyle='#111';ctx.fillStyle='#fff';ctx.fillRect(0,0,r.width,r.height);if(keep){var im=new Image();im.onload=function(){ctx.drawImage(im,0,0,r.width,r.height)};im.src=keep}}
+  function pt(e){var r=c.getBoundingClientRect();return{x:e.clientX-r.left,y:e.clientY-r.top}}
+  c.addEventListener('pointerdown',function(e){drawing=true;last=pt(e);c.setPointerCapture(e.pointerId);ctx.beginPath();ctx.arc(last.x,last.y,1.2,0,7);ctx.fillStyle='#111';ctx.fill();inked=true});
+  c.addEventListener('pointermove',function(e){if(!drawing)return;var p=pt(e);ctx.beginPath();ctx.moveTo(last.x,last.y);ctx.lineTo(p.x,p.y);ctx.stroke();last=p;inked=true});
+  ['pointerup','pointercancel','pointerleave'].forEach(function(ev){c.addEventListener(ev,function(){drawing=false})});
+  $('clearPad').onclick=function(){inked=false;size()};
+  function way(){return $('wType').checked?'type':'draw'}
+  function setWay(){var t=way()==='type';$('typeBox').hidden=!t;$('drawBox').hidden=t;$('typed').required=t;if(!t)size();}
+  $('wDraw').addEventListener('change',setWay);$('wType').addEventListener('change',setWay);
+  $('typed').addEventListener('input',function(){$('sigprev').textContent=$('typed').value});
+  window.addEventListener('resize',size);size();
+  function typedSig(name){var cv=document.createElement('canvas');cv.width=600;cv.height=150;var x=cv.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,600,150);x.fillStyle='#111';x.font='italic 44px "Brush Script MT","Segoe Script",cursive';x.fillText(name,20,95);return cv.toDataURL('image/png')}
+  function show(t,ok){var m=$('msg');m.className='msg '+(ok?'ok':'err');m.textContent=t}
+  function text(){return [].map.call(document.querySelectorAll('#waiver p'),function(p){return p.textContent.trim()}).join('\n')}
+  $('form').addEventListener('submit',function(e){
+    e.preventDefault();$('msg').className='';$('msg').textContent='';
+    var bad=null;
+    [].forEach.call(document.querySelectorAll('#form [required]'),function(el){if(!bad&&(el.type==='checkbox'?!el.checked:!el.value.trim()))bad=el});
+    if(bad){show('Please fill in: '+(document.querySelector('label[for="'+bad.id+'"]')||bad.closest('label')).textContent.replace(/\s+/g,' ').trim());bad.focus();return}
+    var useTyped=way()==='type';
+    if(!useTyped&&!inked){show('Please draw your signature in the white box, or choose "Type it".');c.focus();return}
+    if(useTyped&&$('typed').value.trim().toLowerCase()!==$('sName').value.trim().toLowerCase()){show('Your typed signature needs to match the full legal name in step 3.');$('typed').focus();return}
+    var sigName=useTyped?$('typed').value.trim():$('sName').value.trim();
+    var parts=[].map.call(document.querySelectorAll('.part'),function(f){return{name:f.querySelector('.pName').value,dob:f.querySelector('.pDob').value,medical:f.querySelector('.pMed').value}});
+    var anyMinor=parts.some(function(p){return age(p.dob)<18});
+    if(age($('sDob').value)<18){show('The person signing must be 18 or older.');$('sDob').focus();return}
+    if(anyMinor&&!/parent|guardian/i.test($('sRel').value)){show('A participant is under 18: choose Parent, Legal guardian, or "Myself and my kids".');$('sRel').focus();return}
+    var form={participants:parts,
+      signer:{name:$('sName').value,dob:$('sDob').value,relationship:$('sRel').value,email:$('sEmail').value,phone:$('sPhone').value,address:$('sAddr').value},
+      emergency:{name:$('eName').value,phone:$('ePhone').value},
+      typedName:sigName,consents:{read:$('cRead').checked,esign:$('cEsign').checked},
+      signaturePng:useTyped?typedSig(sigName):c.toDataURL('image/png'),
+      waiverText:text(),device:navigator.userAgent,website:$('website').value,elapsedMs:Date.now()-T0};
+    var go=$('go');go.disabled=true;go.textContent='Saving…';
+    function ok(r){
+      $('form').hidden=true;$('done').hidden=false;$('doneId').textContent=r.id;
+      $('doneMail').textContent=r.emailed?'A copy is on its way to '+form.signer.email+'.':'We saved it, but the email copy didn\'t send. Ask us for a copy any time.';
+      $('done').focus();window.scrollTo(0,0);
+    }
+    function fail(m){go.disabled=false;go.textContent='Sign waiver';show((m||'Something went wrong.')+' Nothing was saved yet, so you can try again.')}
+    fetch(ENDPOINT,{method:'POST',credentials:'omit',redirect:'follow',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(form)})
+      .then(function(r){return r.json()})
+      .then(function(r){r&&r.ok?ok(r):fail(r&&r.error)})
+      .catch(function(){fail('Could not reach the waiver service. Check your connection.')});
+  });
+})();
+</script>
+</body>
+</html>
